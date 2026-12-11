@@ -193,6 +193,6 @@ The dataset is organized in the following directory format:
 
 For commercial purpose usage, please contact Prof. Lianwen Jin: eelwjin@scut.edu.cn.
 
-Copyright 2022-2025, [Deep Learning and Vision Computing Lab](http://www.dlvc-lab.net), South China China University of Technology.
+Copyright 2022-2027, [Deep Learning and Vision Computing Lab](http://www.dlvc-lab.net), South China China University of Technology.
 
 
